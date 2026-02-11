@@ -31,7 +31,7 @@ Python uses new lines to complete a command, as opposed to other programming lan
 Python relies on indentation, using whitespace, to define scope; such as the scope of loops, functions and classes. Other programming languages often use curly-brackets for this purpose.
 """
 #Topic: Python Syntax
-As we learned in the previous page, Python syntax can be executed by writing directly in the Command Line
+# As we learned in the previous page, Python syntax can be executed by writing directly in the Command Line
 
 # Example of Python syntax
 print("Hello, World!")
@@ -80,3 +80,15 @@ if you want to print multiple words on the same line, you can use the end parame
 #Topic: python output /print function
 print("Hello, ", end="")
 print("I will print on the same line.")
+# Python output Numbers
+print(3)
+print(340)
+print(50000)
+
+# Example: you can do math inside the print(.).function
+print(3+5)
+print(2*5)
+
+# Example: Mix Text and numbers:
+# you can combine text and numbers in one output by separating them with a comma:
+print("I am",45,"years old.")
